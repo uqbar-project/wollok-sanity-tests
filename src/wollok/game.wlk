@@ -403,6 +403,8 @@ object game {
   /**
    * Returns a tick object to be used for an action execution over interval time. 
    * The interval is in milliseconds and action is a block without params.
+   * 'execImmediately' if true, the action runs immediately when the tick starts,
+   * otherwise, it waits for the first interval 
   */
   @Type(name="Tick")
   method tick(interval, action, execImmediately) {
