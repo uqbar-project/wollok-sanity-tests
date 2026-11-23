@@ -152,7 +152,7 @@ object game {
   }
 
     /**
-   * Removes all blocks associated to a specific click action
+   * Removes all blocks associated to a click action
    * @see game.onClickDo()
    */
   @Type(name="Void")

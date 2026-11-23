@@ -90,8 +90,14 @@ describe 'whenCollideDo' {
     io.flushEvents(1)
     assert.equals(2, closureMock.calledCount()) 
   }
+}
 
-  test 'clean collision event does not trigger it' {
+describe 'cleanCollideAction' {
+   override method initialize() {
+    game.addVisual(visual)
+  }
+  
+   test 'clean collision event does not trigger it' {
     game.whenCollideDo(visual, closureMock)
     game.addVisual(new Visual())
     io.flushEvents(0)
