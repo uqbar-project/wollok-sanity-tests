@@ -161,7 +161,7 @@ object game {
   }
 
   /**
-   * Removes all blocks associated to a specific double-click action
+   * Removes all blocks associated to a double-click action
    * @see game.onDoubleClickDo()
    */
   @Type(name="Void")
